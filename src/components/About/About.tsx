@@ -57,6 +57,18 @@ export function About() {
               <h4>AI Engineer Intern</h4>
               <p>Merlin Voice (piext.tech) | Sep 2026 - Nov 2026</p>
               <p>Remote (Hyderabad)</p>
+              <p>
+                Developed Python-based speech profiling and benchmarking pipelines for
+                English, Hindi, and Hinglish.
+              </p>
+              <p>
+                Evaluated Whisper, CrisperWhisper, and GPT transcription models, improving
+                filler-word detection through LLM-based evaluation.
+              </p>
+              <p>
+                Built monitoring dashboards using Prometheus and Grafana and contributed
+                to an iOS dictation application.
+              </p>
             </div>
           </div>
 

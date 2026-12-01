@@ -20,7 +20,7 @@ export function Contact(){
         </div>
         <div>
         <a href="tel:+919634563653"><img src={phoneIcon} alt="Phone No" /></a>
-          <a href="tel:+919634563653">(+91) 9634563653</a>
+          <a href="tel:+919634563653">(+91) 9634564653</a>
         </div>  
       </div>
       <Form></Form>

@@ -5,7 +5,14 @@ import ReCAPTCHA from 'react-google-recaptcha';
 import { useEffect, useState } from 'react';
 import validator from 'validator';
 
+declare const process: {
+  env: {
+    REACT_APP_RECAPTCHA_SITE_KEY?: string;
+  };
+};
+
 export function Form() {
+  const [isVerifying, setIsVerifying] = useState(false);
   const [state, handleSubmit] = useForm('mbgoveyw');
   const [validEmail, setValidEmail] = useState(false);
   const [isHuman, setIsHuman] = useState(false);
@@ -72,35 +79,43 @@ export function Form() {
         <ValidationError prefix="Message" field="message" errors={state.errors} />
 
         <ReCAPTCHA
-          sitekey="6Lftcm0rAAAAALLM-vE0qn8arqeD5zzG6LhQPwUt"
-          onChange={(token) => {
-            setIsHuman(true);
-            
-            // Send token to backend for verification
-            fetch("/verify-recaptcha", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify({ token })
-            })
-            .then(res => res.json())
-            .then(data => {
-              if (!data.success) {
-                toast.error("Bot suspected. Please try again.");
-                setIsHuman(false); // Revert
+          sitekey={process.env.REACT_APP_RECAPTCHA_SITE_KEY || ""}
+          onChange={async (token) => {
+            setIsHuman(false);
+
+            if (!token) return;
+
+            setIsVerifying(true);
+
+            try {
+              const res = await fetch("/api/verify-recaptcha", {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ token }),
+              });
+
+              const data = await res.json();
+
+              if (data.success) {
+                setIsHuman(true);
+              } else {
+                toast.error("Bot verification failed. Please try again.");
               }
-            })
-            .catch(() => {
+            } catch {
               toast.error("reCAPTCHA verification failed.");
-              setIsHuman(false);
-            });
+            } finally {
+              setIsVerifying(false);
+            }
           }}
+          onExpired={() => setIsHuman(false)}
+          onErrored={() => setIsHuman(false)}
         />
 
         <button
           type="submit"
-          disabled={state.submitting || !validEmail || !message || !isHuman}
+          disabled={state.submitting || !validEmail || !message || !isHuman || isVerifying}
         >
           Submit
         </button>
