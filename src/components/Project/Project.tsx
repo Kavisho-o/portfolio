@@ -15,50 +15,32 @@ export function Project() {
       <div className="projects">
         {[
           {
-            title: "Aegis : AI-Powered Productivity Engine",
-            desc: "Built a multi-agent AI productivity companion to combat task paralysis using a custom mathematical urgency algorithm. Integrated Gemini 2.5 Flash for autonomous task routing, unstructured email extraction, and a distraction-free 'Focus Tunnel'. Features voice-activated controls, fluid animations, and gamification to actively force focus and execution.",
-            github: "https://github.com/Manan-Joshi750/Aegis-Productivity-Engine",
-            tech: ["MERN", "Zustand", "TailWind CSS", "Gemini SDK"],
+            title: "GitRAG : GitHub Codebase RAG Assistant",
+            desc: "Source-cited question answering over any public Python repository. Chunks code with tree-sitter at function and class boundaries instead of fixed character counts, then retrieves with LangGraph query rewriting, BM25 + vector hybrid search and CrossEncoder reranking. Achieved 100% success on 10 held-out questions (667 chunks) and is deployed as a documented FastAPI service on Render.",
+            github: "https://github.com/Kavisho-o/GitRAG",
+            tech: ["LangGraph", "Hybrid Search", "ChromaDB", "FastAPI"],
           },
           {
-            title: "FinTrack : Personal Finance Management System",
-            desc: "Developed a full-stack personal finance application to seamlessly monitor financial health and wealth management. Features an interactive dashboard with a dynamic 50-30-20 budget tracker, predictive expense forecasting, month-to-month savings rollover, and secure JWT authentication. Includes a comprehensive transaction log with AI receipt scanning.",
-            github: "https://github.com/Manan-Joshi750/Finance_Management-Minor-Project",
-            tech: ["MERN", "TailWind CSS", "JWT Auth", "JavaScript"],
+            title: "AI-Inference-Gateway : Multi-Provider LLM Routing Layer",
+            desc: "A FastAPI gateway that routes requests across five providers (Groq, OpenAI, Anthropic, Gemini, Ollama) with fallback chains and per-provider circuit breakers. Separates retryable from non-retryable errors to save retry budget, and adds token-bucket rate limiting, response caching and cost tracking from actual token usage, benchmarked under concurrent load.",
+            github: "https://github.com/Kavisho-o/AI-Inference-Gateway",
+            tech: ["FastAPI", "Circuit Breakers", "Rate Limiting", "Docker"],
           },
           {
-            title: "Talk-a-tive : Real-Time Chat Application",
-            desc: "Built a full-stack real-time chat app using the MERN stack and Socket.io, supporting both one-on-one and group messaging. Integrated features like JWT authentication, live typing indicators, notification system, group creation with admin controls, and responsive design to ensure smooth user engagement across devices.",
-            github: "https://github.com/Manan-Joshi750/Talk-a-tive__A_Chatting_Application",
-            tech: ["HTML5", "TailWind CSS", "JavaScript", "MERN"],
-          },
-          {
-            title: "MindEase : Your Mental Health Companion",
-            desc: "Developed a full-stack mental wellness platform using MERN. Features include an interactive chatbot, mental health questionnaires, and curated resources to support well-being. Focused on user privacy, empathetic design, and accessibility to provide a secure and supportive experience.",
-            github: "https://github.com/Manan-Joshi750/MindEase",
-            tech: ["MERN", "HTML, HTML5", "CSS, CSS3", "JavaScript"],
-          },
-          {
-            title: "Career Connect : MERN-Based Job Portal",
-            desc: "Built a job portal using the MERN stack enabling job seekers to browse and apply for jobs, while employers can post listings and manage applicants. Integrated JWT authentication, dynamic job listings, application tracking, role-specific dashboards, and Cloudinary image uploads—all wrapped in a responsive design.",
-            github: "https://github.com/Manan-Joshi750/Job_Portal_Application",
-            tech: ["JWT Authentication", "JavaScript", "MERN", "HTML5 & CSS3"],
-          },
-          {
-            title: "Food Delivery Website : React-Powered Ordering UI",
-            desc: "Created a responsive food delivery web app using React.js and Vite. Users can explore food items, manage cart, and place orders with a seamless checkout flow. Includes secure authentication, intuitive UI, and a scalable front-end architecture optimized for both desktop and mobile.",
-            github: "https://github.com/Manan-Joshi750/Food_Delivery",
-            tech: ["React.js", "Vite.js", "HTML5", "CSS3 & TailWind CSS"],
+            title: "ZEPHYR : Journey Risk Intelligence Platform",
+            desc: "Travel risk scoring with departure-time simulation and SHAP explainability. A Random Forest engine scores route-segment risk (0-100) on synthetic India-specific data, validated under distribution shift, with SHAP attributions explaining every prediction. Served by a FastAPI backend with JWT auth that surfaces lower-risk departure slots.",
+            github: "https://github.com/Kavisho-o/Z-Inference-Engine",
+            tech: ["Random Forest", "SHAP", "FastAPI", "JWT Auth"],
           },
         ].map((project, index) => (
           <div
-              className="project"
-              key={index}
-              data-aos="zoom-in-up"
-              data-aos-duration="900"
-              data-aos-easing="ease-out-back"
-              data-aos-delay={index * 180}
-            >
+            className="project"
+            key={index}
+            data-aos="zoom-in-up"
+            data-aos-duration="900"
+            data-aos-easing="ease-out-back"
+            data-aos-delay={index * 180}
+          >
             <header>
               <svg
                 width="50"

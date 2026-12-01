@@ -1,21 +1,23 @@
 import { useEffect } from "react";
 import { Container } from "./styles";
-import MananJoshi from "../../assets/MJ.png";
+
 import python from "../../assets/python.svg";
-import cIcon from "../../assets/C-icon.png";
+import KavishGupta from "../../assets/KG.png";
 import cppIcon from "../../assets/CPP-icon.png";
-import htmlIcon from "../../assets/html-icon.svg";
-import cssIcon from "../../assets/css-icon.svg";
-import jsIcon from "../../assets/js-icon.svg";
-import nodeIcon from "../../assets/node-icon.svg";
-import reactIcon from "../../assets/react-icon.svg";
-import mongoIcon from "../../assets/mongodb-icon.png";
-import typescriptIcon from "../../assets/typescript-icon.svg";
-import viteIcon from "../../assets/vitejs-icon.svg";
-import boostrapIcon from "../../assets/bootstrap-icon.svg";
-import bootstrap5Icon from "../../assets/bootstrap-5-logo-icon.png";
 import codingImage from "../../assets/coding.png";
-import tailwindIcon from "../../assets/tailwind-icon.svg";
+
+import swiftIcon from "../../assets/swift.svg";
+import pytorchIcon from "../../assets/pytorch.svg";
+import sklearnIcon from "../../assets/scikit-learn.svg";
+import fastapiIcon from "../../assets/fastapi.svg";
+import dockerIcon from "../../assets/docker.svg";
+import postgresIcon from "../../assets/postgresql.svg";
+import mysqlIcon from "../../assets/mysql-icon.svg";
+import gitIcon from "../../assets/git.svg";
+import numpyIcon from "../../assets/numpy.svg";
+import pandasIcon from "../../assets/pandas.svg";
+import langchainIcon from "../../assets/langchain.svg";
+
 import AOS from "aos";
 import "aos/dist/aos.css";
 
@@ -32,34 +34,29 @@ export function About() {
         <div className="about-text">
           <h2 data-aos="fade-right">About me</h2>
           <p data-aos="fade-right" data-aos-delay="100">
-            Hi there! I'm Manan, an inquisitive problem-solver passionate about Data Structures, Web Development, and Mathematics.
+            Hi there! I'm Kavish, an inquisitive problem-solver passionate about Data Structures, AI/ML, and Mathematics.
           </p>
           <p
             data-aos="fade-right"
             data-aos-delay="200"
             style={{ marginTop: "2rem", marginBottom: "2rem" }}
           >
-            I craft responsive web applications using the MERN stack, solve algorithmic challenges, and apply mathematical thinking to real-world problems.
+            I build AI-powered applications and scalable backend systems, specializing in LLM integrations, RAG pipelines, and machine learning.
           </p>
 
           <div className="education" data-aos="fade-right" data-aos-delay="300">
             <h3>Education:</h3>
-            <h4>B.Tech in Information Technology (IT)</h4>
-            <p>NIT Jalandhar | 2023 - 2027</p>
-            <p>8.28 CGPA</p>
+            <h4>B.Tech in Electronics and Communications (EC)</h4>
+            <p>KIET Group of Institutions | 2023 - 2027</p>
+            <p>8.0 CGPA</p>
           </div>
 
           <div className="experience" data-aos="fade-right" data-aos-delay="400">
             <h3>Experience:</h3>
-            <div style={{ marginBottom: "1.5rem" }}>
-              <h4>Data Analyst Intern (Python & SAS)</h4>
-              <p>Edulyt India | June 2025 - July 2025</p>
-              <p>Remote</p>
-            </div>
             <div>
-              <h4>C++ Programming Intern</h4>
-              <p>CodeAlpha | May 2025</p>
-              <p>Remote</p>
+              <h4>AI Engineer Intern</h4>
+              <p>Merlin Voice (piext.tech) | Sep 2026 - Nov 2026</p>
+              <p>Remote (Hyderabad)</p>
             </div>
           </div>
 
@@ -67,19 +64,18 @@ export function About() {
           <div className="hard-skills">
             {[
               python,
-              cIcon,
-              jsIcon,
-              reactIcon,
-              typescriptIcon,
-              viteIcon,
               cppIcon,
-              mongoIcon,
-              nodeIcon,
-              htmlIcon,
-              cssIcon,
-              boostrapIcon,
-              tailwindIcon,
-              bootstrap5Icon,
+              swiftIcon,
+              pytorchIcon,
+              sklearnIcon,
+              fastapiIcon,
+              langchainIcon,
+              postgresIcon,
+              mysqlIcon,
+              dockerIcon,
+              gitIcon,
+              numpyIcon,
+              pandasIcon
             ].map((icon, i) => (
               <div
                 className="hability"
@@ -95,7 +91,7 @@ export function About() {
 
         {/* Image from right → fade-left */}
         <div className="about-image" data-aos="fade-left" data-aos-delay="600">
-          <img src={MananJoshi} alt="Manan Joshi" />
+          <img src={KavishGupta} alt="Kavish Gupta" />
         </div>
       </Container>
 
@@ -118,17 +114,17 @@ export function About() {
             <div className="profile-card leetcode">
               <h3>LeetCode</h3>
               <div className="stats">
-                <span className="number">1500+</span>
+                <span className="number">1000+</span>
                 <span className="label">Problems</span>
               </div>
-              <p className="badge" style={{ color: "#006affeb" }}>Guardian <span>(2200+)</span></p>
+              <p className="badge" style={{ color: "#006affeb" }}>Knight <span>(1940+)</span></p>
             </div>
 
             {/* CodeChef */}
             <div className="profile-card codechef">
               <h3>CodeChef</h3>
               <div className="stats">
-                <span className="number">850+</span>
+                <span className="number">200+</span>
                 <span className="label">Problems</span>
               </div>
               <p className="badge" style={{ color: "#570dd8e9" }}>4⭐ Coder <span>(1800+)</span></p>
@@ -141,21 +137,21 @@ export function About() {
                 <span className="number">100+</span>
                 <span className="label">Problems</span>
               </div>
-              <p className="badge" style={{ color: "#00ffd0ff" }}>Specialist <span>(1400+)</span></p>
+              <p className="badge" style={{ color: "#00ffd0ff" }}>Newbie <span>(700+)</span></p>
             </div>
 
             {/* GeeksforGeeks */}
             <div className="profile-card gfg">
               <h3>GeeksforGeeks</h3>
               <div className="stats">
-                <span className="number">900+</span>
+                <span className="number">400+</span>
                 <span className="label">Problems</span>
               </div>
-              <p className="badge" style={{ color: "var(--green)" }}>Institute Rank 1</p>
+              <p className="badge" style={{ color: "var(--green)" }}>Institute Rank 147</p>
             </div>
           </div>
         </div>
       </Container>
     </>
-  );
+  );  
 }

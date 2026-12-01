@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
 import validator from 'validator';
 
 export function Form() {
-  const [state, handleSubmit] = useForm('xknkpqry');
+  const [state, handleSubmit] = useForm('mbgoveyw');
   const [validEmail, setValidEmail] = useState(false);
   const [isHuman, setIsHuman] = useState(false);
   const [message, setMessage] = useState('');
@@ -45,8 +45,11 @@ export function Form() {
 
   return (
     <Container>
-      <h2>Get in touch using the form</h2>
-      <p>⚠️ Note : This form may not be functional due to backend configuration. Feel free to reach out directly via email or contact number. </p>
+      <h2>Let's Connect</h2>
+      <p>
+        Have an opportunity, collaboration, or just want to talk?
+        Feel free to reach out. I'd love to hear from you!
+      </p>
       <form onSubmit={handleSubmit}>
         <input
           placeholder="Email"

@@ -1,7 +1,7 @@
 import { Container } from './styles';
 import { NavHashLink, HashLink } from 'react-router-hash-link';
 import { useState } from 'react';
-import Resume from '../../assets/Manan_Joshi_Resume.pdf';
+import Resume from '../../assets/Kavish-Gupta-Resume.pdf';
 
 export function Header() {
   const [isActive, setActive] = useState(false);
@@ -18,8 +18,8 @@ export function Header() {
   return (
     <Container className="header-fixed">
       <HashLink smooth to="#home" className="logo">
-        <span>{"<Manan "}</span>
-        <span>{" Joshi/>"}</span>
+        <span>{"<Kavish "}</span>
+        <span>{" Gupta/>"}</span>
       </HashLink>
 
       <input

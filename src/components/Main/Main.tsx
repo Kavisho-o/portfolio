@@ -5,20 +5,18 @@ import { About } from "../About/About";
 import { Contact } from "../Contact/Contact";
 import { Project } from "../Project/Project";
 import python from "../../assets/python.svg"
-import cIcon from "../../assets/C-icon.png";
 import cppIcon from "../../assets/CPP-icon.png";
-import mongoIcon from "../../assets/mongodb-icon.png";
-import htmlIcon from "../../assets/html-icon.svg";
-import cssIcon from "../../assets/css-icon.svg";
-import tailwindIcon from "../../assets/tailwind-icon.svg";
-import jsIcon from "../../assets/js-icon.svg";
-import nodeIcon from "../../assets/node-icon.svg";
-import reactIcon from "../../assets/react-icon.svg";
-import typescriptIcon from "../../assets/typescript-icon.svg";
-import viteIcon from "../../assets/vitejs-icon.svg";
-import boostrapIcon from "../../assets/bootstrap-icon.svg";
+import swiftIcon from "../../assets/swift.svg";
+import pytorchIcon from "../../assets/pytorch.svg";
+import sklearnIcon from "../../assets/scikit-learn.svg";
+import fastapiIcon from "../../assets/fastapi.svg";
+import dockerIcon from "../../assets/docker.svg";
+import postgresIcon from "../../assets/postgresql.svg";
+import gitIcon from "../../assets/git.svg";
+import numpyIcon from "../../assets/numpy.svg";
+import pandasIcon from "../../assets/pandas.svg";
+import langchainIcon from "../../assets/langchain.svg";
 import vsCodeIcon from "../../assets/vscode-icon.svg";
-import bootstrap5Icon from "../../assets/bootstrap-5-logo-icon.png";
 
 export function Main() {
   return (
@@ -152,87 +150,19 @@ export function Main() {
                 "weight": "400"
               },
               "image": [
-                {
-                  "src": boostrapIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": bootstrap5Icon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": cssIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": mongoIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": cIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": htmlIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": jsIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                // {
-                //   "src": mysqlIcon,
-                //   "width": 20,
-                //   "height": 20
-                // },
-                {
-                  "src": python,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": cppIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": reactIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": tailwindIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": typescriptIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": nodeIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": vsCodeIcon,
-                  "width": 20,
-                  "height": 20
-                },
-                {
-                  "src": viteIcon,
-                  "width": 20,
-                  "height": 20
-                },
-
+                { "src": python, "width": 20, "height": 20 },
+                { "src": cppIcon, "width": 20, "height": 20 },
+                { "src": swiftIcon, "width": 20, "height": 20 },
+                { "src": pytorchIcon, "width": 20, "height": 20 },
+                { "src": sklearnIcon, "width": 20, "height": 20 },
+                { "src": fastapiIcon, "width": 20, "height": 20 },
+                { "src": dockerIcon, "width": 20, "height": 20 },
+                { "src": postgresIcon, "width": 20, "height": 20 },
+                { "src": gitIcon, "width": 20, "height": 20 },
+                { "src": numpyIcon, "width": 20, "height": 20 },
+                { "src": pandasIcon, "width": 20, "height": 20 },
+                { "src": langchainIcon, "width": 20, "height": 20 },
+                { "src": vsCodeIcon, "width": 20, "height": 20 }
               ],
               "polygon": {
                 "sides": 5
