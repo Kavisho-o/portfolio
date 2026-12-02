@@ -1,128 +1,76 @@
-# 🌟 Manan Joshi | Portfolio Website
+# Kavish Gupta | Portfolio
 
-Welcome to the source code of my **personal portfolio website** — a digital space crafted to reflect who I am as a developer, problem solver, and tech enthusiast. This website is built using modern web technologies like **React**, **styled-components**, and **Animate.css** to deliver a smooth, interactive, and responsive user experience.
+My personal portfolio, built to show the things I work on: LLM applications, RAG pipelines, backend systems and a bit of competitive programming.
 
-Take a peek under the hood to see how the entire site is structured and styled! 🛠️
-
----
-
-## 🚀 Features
-
-- Clean, modern & fully responsive design
-- Smooth entrance animations
-- Modular, maintainable React components
-- Contact form powered by Formspree + Google reCAPTCHA
-- SEO & social media optimized meta tags
-- Google Search Console verification via meta tag
-- Sitemap integration for better indexing
-- Dedicated sections : About Me, Skills, Experience, and more
+**Live:** [kavish-portfolio-navy.vercel.app](https://kavish-portfolio-navy.vercel.app/)
 
 ---
 
-## 🛠️ Tech Stack
+## What's on the site
 
-| 🌐 Technology       | 📖 Documentation                                   |
-|---------------------|----------------------------------------------------|
-| **React**           | [React Docs](https://react.dev/)                   |
-| **Styled Components** | [Styled Docs](https://styled-components.com/)    |
-| **Animate.css**     | [Animate.css Docs](https://animate.style/)         |
-| **Formspree**       | [Formspree Docs](https://formspree.io/)            |
-| **Google reCAPTCHA**| [reCAPTCHA Docs](https://www.google.com/recaptcha/) |
-| **Vite**            | [Vite Docs](https://vitejs.dev/)                   |
+- **About:** who I am, education, and my internship at Merlin Voice
+- **Skills:** the tools I use day to day
+- **Coding profiles:** LeetCode, CodeChef and more
+- **Projects:**
+  - [GitRAG](https://github.com/Kavisho-o/GitRAG): chat with any public GitHub repo using RAG
+  - [AI-Inference-Gateway](https://github.com/Kavisho-o/AI-Inference-Gateway): multi-provider LLM routing with failover and cost tracking
+  - [ZEPHYR](https://github.com/Kavisho-o/Z-Inference-Engine): explainable travel risk scoring with SHAP
+- **Contact:** a working contact form
+
+Responsive on desktop and mobile, with scroll animations throughout.
 
 ---
 
-## 📦 Getting Started
+## Tech stack
 
-Follow these steps to set up and run the project locally :
+| Technology | Used for |
+|---|---|
+| [React](https://react.dev/) + TypeScript | UI and components |
+| [styled-components](https://styled-components.com/) | Styling |
+| [AOS](https://michalsnik.github.io/aos/) and [Animate.css](https://animate.style/) | Scroll and entrance animations |
+| [Formspree](https://formspree.io/) | Contact form backend |
+| [Google reCAPTCHA](https://www.google.com/recaptcha/) | Spam protection |
+| [Vercel](https://vercel.com/) | Hosting |
 
-<pre>
-<code>
-git clone https://github.com/Manan-Joshi750/My_Portfolio.git
-cd My_Portfolio
-</code>
-</pre>
+---
 
-### ✅ Install Dependencies
+## Running it locally
 
-If you face issues with `yarn`, use `npm` instead :
-
-<pre>
-<code>
+```bash
+git clone https://github.com/Kavisho-o/<your-repo-name>.git
+cd <your-repo-name>
 npm install --legacy-peer-deps
-</code>
-</pre>
-
-> This resolves peer dependency conflicts — especially with `react-animate-on-scroll` which expects an older React version.
-
----
-
-### ⚙️ Additional Fixes
-
-1. **JSX Runtime Error (react/jsx-runtime not found)**  
-   Make sure you have the latest version of React and ReactDOM installed :
-
-   <pre>
-   <code>
-   npm install react@latest react-dom@latest
-   </code>
-   </pre>
-
-2. **react-toastify "render not found" error**  
-   Downgrade `react-toastify` to a compatible version if needed :
-
-   <pre>
-   <code>
-   npm install react-toastify@9.1.3
-   </code>
-   </pre>
-
-3. **Google reCAPTCHA v2 Error (Invalid domain for site key)**  
-   Make sure you've added your deployed domain in the [reCAPTCHA Admin Console](https://www.google.com/recaptcha/admin/) and used the correct site key in your code.
-
----
-
-### 🚀 Start the Development Server
-
-<pre>
-<code>
 npm run start
-</code>
-</pre>
+```
 
-Visit 👉 `http://localhost:3000` to view your portfolio live on your local machine.
+Then open `http://localhost:3000`.
 
----
+`--legacy-peer-deps` is needed because some older dependencies expect an older version of React.
 
-### ⚠️ OneDrive Sync Issue
+### If something breaks
 
-During setup, if you see a folder named `~` that cannot be synced with OneDrive :
-
-- It's safe to **delete** this folder.  
-- It does **not affect** project functionality.
+- **`react/jsx-runtime` not found:** run `npm install react@latest react-dom@latest`
+- **`react-toastify` render error:** run `npm install react-toastify@9.1.3`
+- **reCAPTCHA says "Invalid domain for site key":** add your domain in the [reCAPTCHA admin console](https://www.google.com/recaptcha/admin/) and use the matching site key
 
 ---
 
-## 🚀 Deployment
+## Deploying
 
-You can deploy this portfolio on platforms like :
+I host it on Vercel, but Netlify and GitHub Pages work too. After deploying:
 
-- [Vercel](https://vercel.com/)
-- [Netlify](https://netlify.com/)
-- [GitHub Pages](https://pages.github.com/)
-
-After deployment :
-
-- Update your live domain in `public/sitemap.xml`
-- Submit sitemap to [Google Search Console](https://search.google.com/search-console/about)
-- Add the correct `<meta name="google-site-verification">` tag to the `<head>` of your `index.html` for ownership verification
-- Ensure your Formspree form ID is correctly integrated in `Form.tsx`
-- Ensure Google reCAPTCHA site key is valid for your domain
-
-> ⚠️ Do **not remove** the `google-site-verification` meta tag after verification.
+1. Put your live domain in `public/sitemap.xml`
+2. Add your own `google-site-verification` meta tag to `public/index.html` and submit the sitemap in Google Search Console
+3. Use your own Formspree form ID in `Form.tsx`
+4. Use a reCAPTCHA site key that's registered for your domain
+5. Update the `og:` meta tags in `public/index.html` so link previews show your name and image
 
 ---
 
-> Designed and developed with ❤️ by **Manan Joshi**
+## Contact
+
+- Email: kavi.g167@gmail.com
+- LinkedIn: [linkedin.com/in/kavishgupta005](https://linkedin.com/in/kavishgupta005)
+- GitHub: [github.com/Kavisho-o](https://github.com/Kavisho-o)
 
 ---
