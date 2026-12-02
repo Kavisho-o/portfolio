@@ -166,6 +166,13 @@ export const Container = styled.section`
     }
   }
 
+  /* Pull the About photo up (desktop only) */
+  @media (min-width: 961px) {
+    &#about .about-image img {
+      margin-top: -25rem;
+    }
+  }
+
   @media only screen and (max-width: 480px) {
     .about-image {
       max-width: 100%;
